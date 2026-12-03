@@ -1,0 +1,114 @@
+# 忽略所有编译生成的文件
+*.o
+*.obj
+*.exe
+*.so
+*.a
+*.pdb
+*.ilk
+*.exp
+*.sln
+*.sln
+*.stash
+*.tlog
+*.vcxproj
+*.filters
+*.cbt
+*.idb
+
+
+
+# 忽略构建目录
+[Bb]uild/
+/release/
+launcher/debug/*.obj
+launcher/release/launcher.obj
+core/debug/*.obj
+core/release/*.obj
+core/debug
+core/release
+launcher/release
+launcher/debug
+[Oo]bj/
+[Bb]in/
+x64/
+x86/
+plugins/Base_MaterialManager/My Advisor Results - Base_MaterialManager
+plugins/Base_Output/My Advisor Results - Base_Output
+plugins/Base_PhysicalField/My Advisor Results - Base_PhysicalField
+plugins/Base_PostProcessing/My Advisor Results - Base_PostProcessing
+plugins/Base_PreProcessing/My Advisor Results - Base_PreProcessing
+plugins/Base_ProjectManager/My Advisor Results - Base_ProjectManager
+plugins/Base_Slover/My Advisor Results - Base_Slover
+plugins/Base_UiFrame/My Advisor Results - Base_UiFrame
+plugins/Base_Visualization/My Advisor Results - Base_Visualization
+core/My Advisor Results - core
+launcher/My Advisor Results - CAE_BASE
+
+# 忽略IDE相关文件
+.vs/
+.vscode/
+*.suo
+*.user
+*.sdf
+*.ncb
+*.opendb
+
+# 忽略Qt生成的文件
+.qtc_clangd/
+Makefile*
+*.pro.user
+moc_*.cpp
+moc_*.h
+moc_*.obj
+qrc_*.cpp
+ui_*.h
+*.qrc.d
+*.moc
+
+# 忽略CMake生成的文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+
+# 忽略其他中间文件
+*.log
+*.tmp
+*.bak
+*.autosave
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+build/
+/libs/*
+!/libs/ThirdPartyDockingWidget.cmake
+!/libs/ThirdPartySARibbon.cmake
+!/libs/ThirdPartyVTK.cmake
+libs_unused/
+scratch/
+vs-bulid/
+.qtcreator/
+.qtc_clangd/
+.VSCodeCounter/
+.clang-format
+
+# Local backups, reports and mesh diagnostics.
+/TMSR*.zip
+/launcher.zip
+/cmake_options.texi
+/outputs/
+/update/
+/prepared-boundary-layer-check/
+/shared-cap-layer-check/
+/shared-curved-sizing-check/
+/surface-precision-check/
+
+# Large tutorial inputs are distributed separately; retain case.yaml in Git.
+/tmsr_ext/cases/msre7Channel/setup/
+/tmsr_ext/cases/msre7Channel/power_samples/
+/tmsr_ext/cases/pimpleThor_cavityRAS/setup/
+/tmsr_ext/cases/pisoThor_planeChannel/setup/
+

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SingleChannelDialog</class>
+ <widget class="QWidget" name="SingleChannelDialog">
+  <layout class="QVBoxLayout" name="mainLayout">
+   <property name="leftMargin"><number>12</number></property>
+   <property name="topMargin"><number>12</number></property>
+   <property name="rightMargin"><number>12</number></property>
+   <property name="bottomMargin"><number>12</number></property>
+   <property name="spacing"><number>10</number></property>
+   <item>
+    <layout class="QFormLayout" name="parameterForm">
+     <property name="labelAlignment"><set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set></property>
+     <item row="0" column="0"><widget class="QLabel" name="diameterLabel"><property name="text"><string>流道直径</string></property></widget></item>
+     <item row="0" column="1"><widget class="QDoubleSpinBox" name="diameterSpin"><property name="suffix"><string> CAD</string></property><property name="decimals"><number>3</number></property><property name="minimum"><double>0.001</double></property><property name="maximum"><double>1000000.0</double></property><property name="value"><double>20.0</double></property></widget></item>
+     <item row="1" column="0"><widget class="QLabel" name="lengthLabel"><property name="text"><string>有效长度</string></property></widget></item>
+     <item row="1" column="1"><widget class="QDoubleSpinBox" name="lengthSpin"><property name="suffix"><string> CAD</string></property><property name="decimals"><number>3</number></property><property name="minimum"><double>0.001</double></property><property name="maximum"><double>10000000.0</double></property><property name="value"><double>1500.0</double></property></widget></item>
+     <item row="2" column="0"><widget class="QLabel" name="inletExtensionLabel"><property name="text"><string>入口延伸</string></property></widget></item>
+     <item row="2" column="1"><widget class="QDoubleSpinBox" name="inletExtensionSpin"><property name="suffix"><string> CAD</string></property><property name="decimals"><number>3</number></property><property name="minimum"><double>0.0</double></property><property name="maximum"><double>1000000.0</double></property><property name="value"><double>100.0</double></property></widget></item>
+     <item row="3" column="0"><widget class="QLabel" name="outletExtensionLabel"><property name="text"><string>出口延伸</string></property></widget></item>
+     <item row="3" column="1"><widget class="QDoubleSpinBox" name="outletExtensionSpin"><property name="suffix"><string> CAD</string></property><property name="decimals"><number>3</number></property><property name="minimum"><double>0.0</double></property><property name="maximum"><double>1000000.0</double></property><property name="value"><double>100.0</double></property></widget></item>
+    </layout>
+   </item>
+   <item><widget class="QLabel" name="generatedInfoLabel"><property name="text"><string>生成流体域及进出口、壁面分组</string></property><property name="toolTip"><string>区域 / 边界语义：Fluid、inlet、outlet、wall</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+   <item><layout class="QHBoxLayout" name="buttonLayout"><item><spacer name="buttonSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item><item><widget class="QPushButton" name="applyButton"><property name="minimumHeight"><number>32</number></property><property name="text"><string>应用</string></property></widget></item></layout></item>
+   <item><widget class="QLabel" name="statusLabel"><property name="visible"><bool>false</bool></property><property name="text"><string/></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+   <item><spacer name="verticalSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property></spacer></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

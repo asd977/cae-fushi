@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- Database stack (material library) -->
+  <ellipse cx="32" cy="12" rx="22" ry="6" stroke="#405269" stroke-width="2.5" fill="#2D858A" fill-opacity="0.10"/>
+  <path d="M10 12v16c0 3.3 9.8 6 22 6s22-2.7 22-6V12" stroke="#405269" stroke-width="2.5" fill="#2D858A" fill-opacity="0.06"/>
+  <path d="M10 20v16c0 3.3 9.8 6 22 6s22-2.7 22-6V20" stroke="#405269" stroke-width="2.5" fill="none"/>
+  <path d="M10 28v16c0 3.3 9.8 6 22 6s22-2.7 22-6V28" stroke="#405269" stroke-width="2.5" fill="none"/>
+  <path d="M24 14v34M32 13v36M40 14v34" stroke="#438669" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7"/>
+</svg>

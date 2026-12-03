@@ -1,0 +1,42 @@
+{
+    "caseDir": "C:/project/CAE/ElectroCorrCAE/examples/ManualBoundaryDemo/corrosion/manual_bc_demo",
+    "electrodes": [
+        {
+            "areaM2": 0.16000000000000011,
+            "maxCorrosionRateMmYear": 3.1268116236969274,
+            "maxCurrentDensityAM2": 2.6874198566151013,
+            "meanCorrosionRateMmYear": 3.12681162369646,
+            "meanCurrentDensityAM2": 2.6874198566147,
+            "name": "电极表面_碳钢Tafel(手动参数)",
+            "physId": 10,
+            "role": "阳极(失电子腐蚀)",
+            "totalCurrentA": 0.42998717705835227
+        },
+        {
+            "areaM2": 0.16000000000000011,
+            "maxCorrosionRateMmYear": 0,
+            "maxCurrentDensityAM2": 2.6874195460207257,
+            "meanCorrosionRateMmYear": 0,
+            "meanCurrentDensityAM2": -2.6874195460204007,
+            "name": "电极表面_铜合金BV(手动参数)",
+            "physId": 11,
+            "role": "阴极(受保护)",
+            "totalCurrentA": -0.4299871273632644
+        }
+    ],
+    "finalRelativeResidual": 8.751701547965933e-11,
+    "maxCorrosionRateMmYear": 3.1268116236969274,
+    "maxCurrentDensityAM2": 2.6874195451625607,
+    "mode": 1,
+    "netCurrentBalanceA": 4.9695087878109945e-08,
+    "newtonIterations": 11,
+    "phiMaxV": 0.6962970797801942,
+    "phiMinV": 0.26630995255423245,
+    "primaryField": "phil",
+    "pvdFile": "C:/project/CAE/ElectroCorrCAE/examples/ManualBoundaryDemo/corrosion/manual_bc_demo/VTK/corrosion_step0000/corrosion_step0000.pvd",
+    "solver": "MFEM_ElectroCorr",
+    "vectorField": "J",
+    "vtuFiles": [
+        "VTK/corrosion_step0000.vtu"
+    ]
+}

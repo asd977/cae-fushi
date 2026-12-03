@@ -1,0 +1,135 @@
+{
+    "boundaryNodes": [
+        {
+            "id": "bc-anode-manual-tafel",
+            "name": "电极表面_碳钢Tafel(手动参数)",
+            "params": {
+                "alphaA": 0.5,
+                "alphaC": 0.5,
+                "betaAVDec": 0.08,
+                "betaCVDec": 0.12,
+                "curvePointsV_AM2": [
+                ],
+                "densityGCm3": 7.85,
+                "eeqV": -0.72,
+                "electrons": 2,
+                "fixedPotentialV": 0,
+                "i0AAM2": 2,
+                "i0BvAM2": 1,
+                "i0CAM2": 2,
+                "impressedCurrentDensityAM2": 0,
+                "impressedCurrentIsTotal": false,
+                "impressedTotalCurrentA": 0,
+                "inheritFromDomainMaterial": false,
+                "kineticModel": 1,
+                "materialId": "",
+                "molarMassGMol": 55.85,
+                "phiMetalV": 0,
+                "potentialReference": "SHE",
+                "temperatureK": 298.15,
+                "type": 0,
+                "useAnodicTafel": true,
+                "useCathodicTafel": true
+            },
+            "physIds": [
+                10
+            ],
+            "type": 0
+        },
+        {
+            "id": "bc-cathode-manual-bv",
+            "name": "电极表面_铜合金BV(手动参数)",
+            "params": {
+                "alphaA": 0.5,
+                "alphaC": 0.5,
+                "betaAVDec": 0.08,
+                "betaCVDec": 0.1,
+                "curvePointsV_AM2": [
+                ],
+                "densityGCm3": 8.96,
+                "eeqV": -0.2,
+                "electrons": 2,
+                "fixedPotentialV": 0,
+                "i0AAM2": 1,
+                "i0BvAM2": 0.8,
+                "i0CAM2": 1,
+                "impressedCurrentDensityAM2": 0,
+                "impressedCurrentIsTotal": false,
+                "impressedTotalCurrentA": 0,
+                "inheritFromDomainMaterial": false,
+                "kineticModel": 2,
+                "materialId": "",
+                "molarMassGMol": 63.55,
+                "phiMetalV": 0,
+                "potentialReference": "SHE",
+                "temperatureK": 298.15,
+                "type": 0,
+                "useAnodicTafel": true,
+                "useCathodicTafel": true
+            },
+            "physIds": [
+                11
+            ],
+            "type": 0
+        },
+        {
+            "id": "bc-insulation-walls",
+            "name": "绝缘_海水槽壁面",
+            "params": {
+                "alphaA": 0.5,
+                "alphaC": 0.5,
+                "betaAVDec": 0.08,
+                "betaCVDec": 0.1,
+                "curvePointsV_AM2": [
+                ],
+                "densityGCm3": 7.85,
+                "eeqV": 0,
+                "electrons": 2,
+                "fixedPotentialV": 0,
+                "i0AAM2": 1,
+                "i0BvAM2": 1,
+                "i0CAM2": 1,
+                "impressedCurrentDensityAM2": 0,
+                "impressedCurrentIsTotal": false,
+                "impressedTotalCurrentA": 0,
+                "inheritFromDomainMaterial": true,
+                "kineticModel": 1,
+                "materialId": "",
+                "molarMassGMol": 55.9,
+                "phiMetalV": 0,
+                "potentialReference": "SHE",
+                "temperatureK": 298.15,
+                "type": 4,
+                "useAnodicTafel": true,
+                "useCathodicTafel": true
+            },
+            "physIds": [
+                12
+            ],
+            "type": 4
+        }
+    ],
+    "domains": [
+        {
+            "materialId": "elec-seawater",
+            "name": "Seawater_Electrolyte",
+            "physId": 1,
+            "sigmaSm": 5
+        }
+    ],
+    "environment": {
+        "conductivitySm": 5,
+        "dissolvedOxygenMgL": 6.5,
+        "humidityPct": 65,
+        "mode": 0,
+        "ph": 8.1,
+        "pressureKpa": 101.325,
+        "salinityPpt": 35,
+        "saltFallMg100Cm2": 43,
+        "series": [
+        ],
+        "temperatureC": 25,
+        "useTimeSeries": false
+    },
+    "schema": 2
+}

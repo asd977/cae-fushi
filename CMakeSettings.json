@@ -1,0 +1,61 @@
+{
+  "configurations": [
+    {
+      "name": "Qt-Release",
+      "generator": "Ninja",
+      "configurationType": "Release",
+      "buildRoot": "${projectDir}/out/build/Qt-Release",
+      "installRoot": "${projectDir}/out/build/Qt-Release",
+      "cmakeCommandArgs": "-DBUILD_TMSR_EXT=ON -DCMAKE_TOOLCHAIN_FILE= -DCMAKE_DISABLE_FIND_PACKAGE_Vulkan=TRUE",
+      "buildCommandArgs": "-j 8",
+      "inheritEnvironments": [
+        "msvc_x64_x64"
+      ],
+      "variables": [
+        {
+          "name": "CMAKE_CXX_COMPILER",
+          "value": "cl.exe",
+          "type": "STRING"
+        },
+        {
+          "name": "CAE_3RDPARTY_ROOT",
+          "value": "${projectDir}/libs",
+          "type": "PATH"
+        }
+      ]
+    },
+    {
+      "name": "Linux-Release",
+      "generator": "Ninja",
+      "configurationType": "Release",
+      "remoteMachineName": "${defaultRemoteMachineName}",
+      "cmakeExecutable": "cmake",
+      "inheritEnvironments": [
+        "linux_x64"
+      ],
+      "remoteCopySources": true,
+      "remoteCopySourcesMethod": "rsync",
+      "remoteCMakeListsRoot": "$HOME/.vs/${projectDirName}",
+      "remoteBuildRoot": "$HOME/.vs/${projectDirName}/out/build/linux-release",
+      "remoteInstallRoot": "$HOME/.vs/${projectDirName}/out/build/linux-release",
+      "remoteCopySourcesExclusionList": [
+        ".git/**",
+        ".vs/**",
+        "out/**",
+        "build/**",
+        "docs/**",
+        "libs/OCC-7.9.3/**",
+        "libs/gmsh-4.15.2-occ-7.9.3/**",
+        "libs/vtk/**",
+        "libs/Qt6-AdvancedDock/**",
+        "libs/SARibbon-qt6/**",
+        "libs/SMESH-occ-7.9.3/**",
+        "libs/boost_1_84_0/**",
+        "libs/pthreads-win32/**"
+      ],
+      "cmakeCommandArgs": "-DBUILD_TMSR_EXT=ON -DCAE_ENABLE_SMESH_BACKEND=ON",
+      "buildCommandArgs": "-j 8",
+      "variables": []
+    }
+  ]
+}

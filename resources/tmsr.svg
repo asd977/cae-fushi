@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>TMSR</title>
+  <rect x="12" y="12" width="232" height="232" rx="48" fill="#153e64"/>
+  <path d="M60 184V88a28 28 0 0 1 28-28h28" fill="none" stroke="#58cce2" stroke-width="14" stroke-linecap="round"/>
+  <path d="m104 44 18 16-18 16" fill="none" stroke="#58cce2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M196 72v96a28 28 0 0 1-28 28h-28" fill="none" stroke="#ffab54" stroke-width="14" stroke-linecap="round"/>
+  <path d="m152 180-18 16 18 16" fill="none" stroke="#ffab54" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 90h80v24h-27v66h-26v-66H88z" fill="#fff"/>
+</svg>

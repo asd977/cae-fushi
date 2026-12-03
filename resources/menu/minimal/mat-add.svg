@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- Material flask with plus -->
+  <path d="M20 6h24v10l14 25a5 5 0 0 1-4.5 7.5H10.5A5 5 0 0 1 6 41l14-25z" stroke="#438669" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="#438669" fill-opacity="0.10"/>
+  <path d="M20 6h24" stroke="#438669" stroke-width="3" stroke-linecap="round"/>
+  <path d="M13 41h38l-6-10H19z" fill="#438669" fill-opacity="0.45"/>
+  <path d="M32 26v18M23 35h18" stroke="#438669" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,466 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+ <class>IsosurfaceSettingsWidget</class>
+ <widget class="QWidget" name="IsosurfaceSettingsWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>420</width>
+    <height>650</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>等值面</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>8</number>
+   </property>
+   <property name="leftMargin">
+    <number>9</number>
+   </property>
+   <property name="topMargin">
+    <number>9</number>
+   </property>
+   <property name="rightMargin">
+    <number>9</number>
+   </property>
+   <property name="bottomMargin">
+    <number>9</number>
+   </property>
+   <item>
+    <widget class="QGroupBox" name="resultDataGroupBox">
+     <property name="title">
+      <string>结果</string>
+     </property>
+     <layout class="QGridLayout" name="resultDataLayout" columnstretch="0,1">
+      <item row="0" column="0">
+       <widget class="QLabel" name="analysisLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+        <property name="text">
+         <string>计算工况</string>
+        </property>
+        <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="analysisComboBox" />
+      </item>
+      <property name="horizontalSpacing">
+       <number>8</number>
+      </property>
+      <property name="verticalSpacing">
+       <number>6</number>
+      </property>
+      <item row="1" column="0">
+       <widget class="QLabel" name="resultStageLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+        <property name="text">
+         <string>结果阶段</string>
+        </property>
+        <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="resultDirComboBox" />
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="resultTimeLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+        <property name="text">
+         <string>结果时刻</string>
+        </property>
+        <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QComboBox" name="resultTimeComboBox" />
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="resultTypeLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+        <property name="text">
+         <string>结果文件</string>
+        </property>
+        <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QComboBox" name="stepComboBox" />
+      </item>
+      <item row="4" column="0">
+       <widget class="QLabel" name="scalarLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+        <property name="text">
+         <string>物理量</string>
+        </property>
+        <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+      </item>
+      <item row="4" column="1">
+       <widget class="QComboBox" name="scalarComboBox" />
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="displayGroupBox">
+     <property name="title">
+      <string>显示</string>
+     </property>
+     <layout class="QGridLayout" name="displayGridLayout" columnstretch="0,1">
+      <property name="horizontalSpacing">
+       <number>8</number>
+      </property>
+      <property name="verticalSpacing">
+       <number>7</number>
+      </property>
+      <item row="0" column="0">
+       <widget class="QCheckBox" name="showScalarBarCheckBox">
+        <property name="text">
+         <string>显示色标</string>
+        </property>
+        <property name="checked">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QPushButton" name="displaySettingsButton">
+        <property name="text">
+         <string>显示设置...</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="geometryGroupBox">
+     <property name="title">
+      <string>等值面设置</string>
+     </property>
+     <layout class="QVBoxLayout" name="geometryLayout">
+      <property name="spacing">
+       <number>8</number>
+      </property>
+      <item>
+       <layout class="QHBoxLayout" name="modeLayout">
+        <item>
+         <widget class="QLabel" name="modeLabel">
+          <property name="text">
+           <string>生成方式</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QRadioButton" name="singleIsoRadioButton">
+          <property name="text">
+           <string>单等值面</string>
+          </property>
+          <property name="checked">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QRadioButton" name="multiIsoRadioButton">
+          <property name="text">
+           <string>多等值面</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="modeSpacer">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QStackedWidget" name="isoModeStackedWidget">
+        <property name="currentIndex">
+         <number>0</number>
+        </property>
+        <widget class="QWidget" name="singleIsoPage">
+         <layout class="QGridLayout" name="singleIsoLayout" columnstretch="0,1">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="horizontalSpacing">
+           <number>8</number>
+          </property>
+          <property name="verticalSpacing">
+           <number>6</number>
+          </property>
+          <item row="0" column="0" colspan="2">
+           <layout class="QHBoxLayout" name="valueModeLayout">
+            <item>
+             <widget class="QLabel" name="valueModeLabel">
+              <property name="text">
+               <string>方式</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QRadioButton" name="percentModeRadioButton">
+              <property name="text">
+               <string>比例</string>
+              </property>
+              <property name="checked">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QRadioButton" name="valueModeRadioButton">
+              <property name="text">
+               <string>数值</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="valueModeSpacer">
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>20</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="percentLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+            <property name="text">
+             <string>等值比例</string>
+            </property>
+            <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QSlider" name="isoSlider">
+            <property name="minimum">
+             <number>0</number>
+            </property>
+            <property name="maximum">
+             <number>100</number>
+            </property>
+            <property name="value">
+             <number>50</number>
+            </property>
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="valueLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+            <property name="text">
+             <string>等值数值</string>
+            </property>
+            <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QDoubleSpinBox" name="isoSpin">
+            <property name="decimals">
+             <number>6</number>
+            </property>
+            <property name="minimum">
+             <double>-999999999.000000000000000</double>
+            </property>
+            <property name="maximum">
+             <double>999999999.000000000000000</double>
+            </property>
+            <property name="keyboardTracking">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="multiIsoPage">
+         <layout class="QGridLayout" name="multiIsoLayout" columnstretch="0,1">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="horizontalSpacing">
+           <number>8</number>
+          </property>
+          <property name="verticalSpacing">
+           <number>6</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QLabel" name="countLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+            <property name="text">
+             <string>等值面数量</string>
+            </property>
+            <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QSpinBox" name="isoCountSpin">
+            <property name="minimum">
+             <number>1</number>
+            </property>
+            <property name="maximum">
+             <number>100</number>
+            </property>
+            <property name="value">
+             <number>5</number>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0" colspan="2">
+           <widget class="QCheckBox" name="includeEndsCheck">
+            <property name="text">
+             <string>包含两端</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item>
+      <spacer name="buttonSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="confirmPushButton">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>30</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>生成多等值面</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>

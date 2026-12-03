@@ -1,0 +1,372 @@
+[
+  {
+    "id": "lib-1",
+    "category": "钢铁材料",
+    "name": "20#碳素钢",
+    "density": 7.85,
+    "molar": 55.9,
+    "electrons": 2,
+    "source": "索引映射 Q235",
+    "file": "20#碳素钢.txt"
+  },
+  {
+    "id": "lib-2",
+    "category": "钢铁材料",
+    "name": "船用特种钢",
+    "density": 7.85,
+    "molar": 55.9,
+    "electrons": 2,
+    "source": "索引映射 Q235",
+    "file": "船用特种钢.txt"
+  },
+  {
+    "id": "lib-3",
+    "category": "钢铁材料",
+    "name": "980高强钢",
+    "density": 7.9,
+    "molar": 55.9,
+    "electrons": 3,
+    "source": "索引映射 Fe（代用）",
+    "file": "980高强钢.txt"
+  },
+  {
+    "id": "lib-4",
+    "category": "钢铁材料",
+    "name": "Q235碳素钢",
+    "density": 7.85,
+    "molar": 55.9,
+    "electrons": 2,
+    "source": "内置 Q235",
+    "file": "Q235碳素钢.txt"
+  },
+  {
+    "id": "lib-5",
+    "category": "钢铁材料",
+    "name": "QD685锻钢",
+    "density": 7.9,
+    "molar": 55.9,
+    "electrons": 3,
+    "source": "索引映射 Fe（代用）",
+    "file": "QD685锻钢.txt"
+  },
+  {
+    "id": "lib-6",
+    "category": "钢铁材料",
+    "name": "QD785锻钢",
+    "density": 7.9,
+    "molar": 55.9,
+    "electrons": 3,
+    "source": "索引映射 Fe（代用）",
+    "file": "QD785锻钢.txt"
+  },
+  {
+    "id": "lib-7",
+    "category": "铝合金",
+    "name": "2024铝合金",
+    "density": 2.78,
+    "molar": 27.9,
+    "electrons": 3,
+    "source": "内置 2024",
+    "file": "2024铝合金.txt"
+  },
+  {
+    "id": "lib-8",
+    "category": "铝合金",
+    "name": "3003铝合金",
+    "density": 2.73,
+    "molar": 27.1,
+    "electrons": 3,
+    "source": "内置 3003",
+    "file": "3003铝合金.txt"
+  },
+  {
+    "id": "lib-9",
+    "category": "铝合金",
+    "name": "5系铝合金",
+    "density": 2.68,
+    "molar": 26.9,
+    "electrons": 3,
+    "source": "索引映射 5052",
+    "file": "5系铝合金.txt"
+  },
+  {
+    "id": "lib-10",
+    "category": "铝合金",
+    "name": "7075铝合金",
+    "density": 2.81,
+    "molar": 28.5,
+    "electrons": 3,
+    "source": "内置 7075",
+    "file": "7075铝合金.txt"
+  },
+  {
+    "id": "lib-11",
+    "category": "铝合金",
+    "name": "ADC12铝合金",
+    "density": 2.7,
+    "molar": 27.0,
+    "electrons": 3,
+    "source": "索引映射 1050",
+    "file": "ADC12铝合金.txt"
+  },
+  {
+    "id": "lib-12",
+    "category": "铝合金",
+    "name": "Al-Zn-In牺牲阳极",
+    "density": 2.7,
+    "molar": 27.0,
+    "electrons": 3,
+    "source": "索引映射 AlAnode",
+    "file": "Al-Zn-In牺牲阳极.txt"
+  },
+  {
+    "id": "lib-13",
+    "category": "铝合金",
+    "name": "纯Al",
+    "density": 2.7,
+    "molar": 27.0,
+    "electrons": 3,
+    "source": "索引映射 Al",
+    "file": "纯Al.txt"
+  },
+  {
+    "id": "lib-14",
+    "category": "铝合金",
+    "name": "锌铝",
+    "density": 6.9,
+    "molar": 62.0,
+    "electrons": 2,
+    "source": "索引映射 ZnAlMg",
+    "file": "锌铝.txt"
+  },
+  {
+    "id": "lib-15",
+    "category": "不锈钢",
+    "name": "2205双相不锈钢",
+    "density": 7.8,
+    "molar": 56.0,
+    "electrons": 2,
+    "source": "内置 2205",
+    "file": "2205双相不锈钢.txt"
+  },
+  {
+    "id": "lib-16",
+    "category": "不锈钢",
+    "name": "2507双相不锈钢",
+    "density": 7.8,
+    "molar": 56.5,
+    "electrons": 2,
+    "source": "内置 2507",
+    "file": "2507双相不锈钢.txt"
+  },
+  {
+    "id": "lib-17",
+    "category": "不锈钢",
+    "name": "304奥氏体不锈钢",
+    "density": 8.0,
+    "molar": 55.6,
+    "electrons": 2,
+    "source": "内置 304",
+    "file": "304奥氏体不锈钢.txt"
+  },
+  {
+    "id": "lib-18",
+    "category": "不锈钢",
+    "name": "314奥氏体不锈钢",
+    "density": 8.0,
+    "molar": 55.6,
+    "electrons": 2,
+    "source": "索引映射 304",
+    "file": "314奥氏体不锈钢.txt"
+  },
+  {
+    "id": "lib-19",
+    "category": "不锈钢",
+    "name": "316L超低碳奥氏体不锈钢",
+    "density": 8.0,
+    "molar": 56.3,
+    "electrons": 2,
+    "source": "内置 316L",
+    "file": "316L超低碳奥氏体不锈钢.txt"
+  },
+  {
+    "id": "lib-20",
+    "category": "不锈钢",
+    "name": "316奥氏体不锈钢",
+    "density": 8.0,
+    "molar": 56.3,
+    "electrons": 2,
+    "source": "内置 316",
+    "file": "316奥氏体不锈钢.txt"
+  },
+  {
+    "id": "lib-21",
+    "category": "不锈钢",
+    "name": "321奥氏体不锈钢",
+    "density": 8.0,
+    "molar": 55.7,
+    "electrons": 2,
+    "source": "内置 321",
+    "file": "321奥氏体不锈钢.txt"
+  },
+  {
+    "id": "lib-22",
+    "category": "镁合金",
+    "name": "AZ31镁合金",
+    "density": 1.77,
+    "molar": 24.7,
+    "electrons": 2,
+    "source": "内置 AZ31",
+    "file": "AZ31镁合金.txt"
+  },
+  {
+    "id": "lib-23",
+    "category": "铜合金",
+    "name": "B10铁白铜",
+    "density": 8.9,
+    "molar": 63.0,
+    "electrons": 2,
+    "source": "内置 B10",
+    "file": "B10铁白铜.txt"
+  },
+  {
+    "id": "lib-24",
+    "category": "铜合金",
+    "name": "B30铁白铜",
+    "density": 8.95,
+    "molar": 62.0,
+    "electrons": 2,
+    "source": "内置 B30",
+    "file": "B30铁白铜.txt"
+  },
+  {
+    "id": "lib-25",
+    "category": "铜合金",
+    "name": "HMn58-2锰黄铜",
+    "density": 8.4,
+    "molar": 63.0,
+    "electrons": 2,
+    "source": "索引映射 H62",
+    "file": "HMn58-2锰黄铜.txt"
+  },
+  {
+    "id": "lib-26",
+    "category": "铜合金",
+    "name": "TP2紫铜",
+    "density": 9.0,
+    "molar": 63.6,
+    "electrons": 2,
+    "source": "索引映射 Cu",
+    "file": "TP2紫铜.txt"
+  },
+  {
+    "id": "lib-27",
+    "category": "铜合金",
+    "name": "ZCuZn16Si4硅黄铜",
+    "density": 8.2,
+    "molar": 62.7,
+    "electrons": 2,
+    "source": "内置 ZCuZn16Si4",
+    "file": "ZCuZn16Si4硅黄铜.txt"
+  },
+  {
+    "id": "lib-28",
+    "category": "铜合金",
+    "name": "ZCuZn40Mn2锰黄铜",
+    "density": 8.4,
+    "molar": 63.0,
+    "electrons": 2,
+    "source": "索引映射 H62",
+    "file": "ZCuZn40Mn2锰黄铜.txt"
+  },
+  {
+    "id": "lib-29",
+    "category": "铜合金",
+    "name": "ZHSi80-3硅黄铜",
+    "density": 8.2,
+    "molar": 62.7,
+    "electrons": 2,
+    "source": "索引映射 ZCuZn16Si4",
+    "file": "ZHSi80-3硅黄铜.txt"
+  },
+  {
+    "id": "lib-30",
+    "category": "铜合金",
+    "name": "ZQSn10-2锡青铜",
+    "density": 8.8,
+    "molar": 67.0,
+    "electrons": 2,
+    "source": "索引映射 QSn6.5-0.1",
+    "file": "ZQSn10-2锡青铜.txt"
+  },
+  {
+    "id": "lib-31",
+    "category": "钛合金",
+    "name": "TA10钛合金",
+    "density": 4.5,
+    "molar": 48.0,
+    "electrons": 4,
+    "source": "内置 TA10",
+    "file": "TA10钛合金.txt"
+  },
+  {
+    "id": "lib-32",
+    "category": "钛合金",
+    "name": "TA24钛合金",
+    "density": 4.51,
+    "molar": 47.9,
+    "electrons": 4,
+    "source": "索引映射 TA2",
+    "file": "TA24钛合金.txt"
+  },
+  {
+    "id": "lib-33",
+    "category": "钛合金",
+    "name": "TA2钛合金",
+    "density": 4.51,
+    "molar": 47.9,
+    "electrons": 4,
+    "source": "内置 TA2",
+    "file": "TA2钛合金.txt"
+  },
+  {
+    "id": "lib-34",
+    "category": "钛合金",
+    "name": "TA5钛合金",
+    "density": 4.51,
+    "molar": 47.9,
+    "electrons": 4,
+    "source": "索引映射 TA2",
+    "file": "TA5钛合金.txt"
+  },
+  {
+    "id": "lib-35",
+    "category": "锌及阳极材料",
+    "name": "纯Zn",
+    "density": 7.1,
+    "molar": 65.4,
+    "electrons": 2,
+    "source": "索引映射 Zn",
+    "file": "纯Zn.txt"
+  },
+  {
+    "id": "lib-36",
+    "category": "其他材料",
+    "name": "石墨",
+    "density": 7.9,
+    "molar": 55.9,
+    "electrons": 3,
+    "source": "索引映射 Fe（代用）",
+    "file": "石墨.txt"
+  },
+  {
+    "id": "lib-37",
+    "category": "其他材料",
+    "name": "碳纤维复合材料",
+    "density": 7.9,
+    "molar": 55.9,
+    "electrons": 3,
+    "source": "索引映射 Fe（代用）",
+    "file": "碳纤维复合材料.txt"
+  }
+]

@@ -1,0 +1,208 @@
+/* GEOCAE ADS Docking theme. ADS remains the layout engine only. */
+
+ads--CDockManager,
+ads--CDockContainerWidget {
+    background: #e9eeec;
+}
+
+ads--CDockContainerWidget {
+    padding: 2px;
+}
+
+ads--CDockAreaWidget {
+    background: #ffffff;
+    border: 1px solid #cfd9d6;
+}
+
+ads--CDockAreaWidget[focused="true"] {
+    border: 1px solid #7fa99e;
+}
+
+ads--CDockAreaTitleBar {
+    background: #f3f6f5;
+    border: none;
+    border-bottom: 1px solid #d4ddda;
+    min-height: 32px;
+    max-height: 32px;
+    padding: 0px;
+}
+
+ads--CDockWidgetTab {
+    color: #586864;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    min-height: 30px;
+    max-height: 30px;
+    padding: 0px 12px;
+    qproperty-iconSize: 15px 15px;
+}
+
+ads--CDockWidgetTab:hover {
+    color: #173f3b;
+    background: #e6efec;
+}
+
+ads--CDockWidgetTab[activeTab="true"],
+ads--CDockWidgetTab[focused="true"] {
+    color: #173f3b;
+    background: #ffffff;
+    border-bottom: 2px solid #23766f;
+}
+
+ads--CDockWidgetTab QLabel,
+ads--CDockWidgetTab QLabel#dockWidgetTabLabel {
+    color: #586864;
+    background: transparent;
+    font-family: "Microsoft YaHei", "微软雅黑", "Segoe UI";
+    font-size: 9pt;
+    font-weight: 500;
+}
+
+ads--CDockWidgetTab:hover QLabel,
+ads--CDockWidgetTab:hover QLabel#dockWidgetTabLabel,
+ads--CDockWidgetTab[activeTab="true"] QLabel,
+ads--CDockWidgetTab[activeTab="true"] QLabel#dockWidgetTabLabel,
+ads--CDockWidgetTab[focused="true"] QLabel,
+ads--CDockWidgetTab[focused="true"] QLabel#dockWidgetTabLabel {
+    color: #173f3b;
+}
+
+ads--CTitleBarButton {
+    background: transparent;
+    border: none;
+    border-radius: 3px;
+    min-width: 22px;
+    min-height: 22px;
+    max-width: 22px;
+    max-height: 22px;
+    margin: 4px 2px;
+    padding: 3px;
+}
+
+ads--CTitleBarButton:hover {
+    background: #e1ebe8;
+}
+
+ads--CTitleBarButton:pressed {
+    background: #cfdfda;
+}
+
+#tabsMenuButton::menu-indicator {
+    image: none;
+}
+
+#tabsMenuButton {
+    qproperty-icon: url(:/resources/images/tabs-menu-button.svg);
+    qproperty-iconSize: 13px;
+}
+
+#dockAreaCloseButton {
+    qproperty-icon: url(:/resources/images/close-button.svg),
+                    url(:/resources/images/close-button-disabled.svg) disabled;
+    qproperty-iconSize: 13px;
+}
+
+#dockAreaCloseButton:hover {
+    background: #c94b4b;
+    qproperty-icon: url(:/resources/images/close-button-focused.svg);
+}
+
+#dockAreaAutoHideButton {
+    qproperty-icon: url(:/resources/images/vs-pin-button.svg),
+                    url(:/resources/images/vs-pin-button-disabled.svg) disabled;
+    qproperty-iconSize: 13px;
+}
+
+ads--CAutoHideDockContainer #dockAreaAutoHideButton {
+    qproperty-icon: url(:/resources/images/vs-pin-button-pinned-focused.svg);
+    qproperty-iconSize: 13px;
+}
+
+#dockAreaUndockButton,
+#detachGroupButton {
+    qproperty-icon: url(:/resources/images/detach-button.svg),
+                    url(:/resources/images/detach-button-disabled.svg) disabled;
+    qproperty-iconSize: 13px;
+}
+
+#tabCloseButton {
+    background: transparent;
+    border: none;
+    border-radius: 3px;
+    qproperty-icon: url(:/resources/images/close-button.svg),
+                    url(:/resources/images/close-button-disabled.svg) disabled;
+    qproperty-iconSize: 12px;
+}
+
+#tabCloseButton:hover {
+    background: #e1ebe8;
+}
+
+QScrollArea#dockWidgetScrollArea {
+    padding: 0px;
+    border: none;
+}
+
+ads--CDockWidget {
+    background: #ffffff;
+    border: none;
+}
+
+ads--CAutoHideSideBar {
+    background: #edf2f0;
+    border: none;
+    qproperty-spacing: 8;
+}
+
+#sideTabsContainerWidget {
+    background: transparent;
+}
+
+ads--CAutoHideTab {
+    color: #566762;
+    background: transparent;
+    border: none;
+    border-left: 3px solid transparent;
+    padding: 5px 3px;
+    qproperty-iconSize: 15px 15px;
+}
+
+ads--CAutoHideTab:hover,
+ads--CAutoHideTab[activeTab="true"] {
+    color: #173f3b;
+    background: #dcebe6;
+    border-left: 3px solid #23766f;
+}
+
+ads--CAutoHideDockContainer {
+    background: #ffffff;
+    border: 1px solid #90ada5;
+}
+
+ads--CAutoHideDockContainer ads--CDockAreaTitleBar {
+    background: #e5efec;
+    border-bottom: 1px solid #c6d6d1;
+}
+
+#autoHideTitleLabel {
+    color: #173f3b;
+    padding-left: 7px;
+    font-weight: 600;
+}
+
+ads--CResizeHandle {
+    background: #d2dcd9;
+}
+
+ads--CResizeHandle:hover {
+    background: #86aaa0;
+}
+
+QSplitter::handle {
+    background: #d3dcda;
+}
+
+QSplitter::handle:hover {
+    background: #83aa9f;
+}

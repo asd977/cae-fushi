@@ -1,0 +1,44 @@
+--- a/src/Netgen/libsrc/meshing/meshfunc.cpp
++++ b/src/Netgen/libsrc/meshing/meshfunc.cpp
+@@ -242,6 +242,16 @@
+               NgArray<int, PointIndex::BASE> glob2loc(mesh3d.GetNP());
+               glob2loc = -1;
+ 
++              // Volume repair/optimisation can create new open-front points
++              // outside the initial surface bounding box. Every referenced
++              // boundary point must be registered before global-to-local
++              // conversion; otherwise -1 reaches AdFront3 and corrupts memory.
++              // Extend the candidate box from the current native front, without
++              // changing coordinates, meshing parameters or the CAD boundary.
++              for (int i = 1; i <= mesh3d.GetNOpenElements(); ++i)
++                for (PointIndex pi : mesh3d.OpenElement(i).PNums())
++                  domain_bbox.Add(mesh3d[pi]);
++
+               // for (PointIndex pi = mesh3d.Points().Begin(); pi < mesh3d.Points().End(); pi++)
+               for (PointIndex pi : mesh3d.Points().Range())
+                 if (domain_bbox.IsIn (mesh3d[pi]))
+@@ -254,7 +264,11 @@
+               {
+                  Element2d hel = mesh3d.OpenElement(i);
+                  for (int j = 0; j < hel.GetNP(); j++)
++                 {
++                    if (glob2loc[hel[j]] < PointIndex::BASE)
++                      throw NgException("Unmapped point in volume advancing-front boundary");
+                     hel[j] = glob2loc[hel[j]];
++                 }
+                  meshing.AddBoundaryElement (hel);
+                  // meshing.AddBoundaryElement (mesh3d.OpenElement(i));
+               }
+--- a/src/Netgen/libsrc/meshing/adfront3.cpp
++++ b/src/Netgen/libsrc/meshing/adfront3.cpp
+@@ -115,6 +115,10 @@
+ {
+   int i, minfn;
+ 
++  for (i = 0; i < aface.GetNP(); ++i)
++    if (aface[i] < PointIndex::BASE || aface[i] >= points.Size() + PointIndex::BASE)
++      throw NgException("Invalid point index in advancing-front boundary");
++
+   nff++;
+ 
+   for (i = 0; i < aface.GetNP(); i++)

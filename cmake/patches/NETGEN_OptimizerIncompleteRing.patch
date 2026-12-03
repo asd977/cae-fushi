@@ -1,0 +1,16 @@
+--- a/src/Netgen/libsrc/meshing/improve3.cpp
++++ b/src/Netgen/libsrc/meshing/improve3.cpp
+@@ -2549,6 +2549,13 @@
+                           suroundpts[l] = newpi;
+                         }
+                 }
++
++          // An open/disconnected edge star has no next tetrahedron. Do not
++          // pass PointIndex::INVALID to CalcBad() and read before Points().
++          // No closed ring exists for this local swap. Leave its tetrahedra
++          // unchanged; this is not a mesh acceptance or boundary-check bypass.
++          if (!newpi.IsValid())
++              return 0.0;
+         }
+ 
+ 

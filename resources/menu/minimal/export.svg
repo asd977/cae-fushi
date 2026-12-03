@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- Tray Back Plate -->
+  <path d="M12 28h40v24H12z" stroke="#405269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="#405269" fill-opacity="0.08"/>
+
+  <!-- Arrow pointing up (Export) -->
+  <path d="M32 36V12" stroke="#3B7FAD" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 22l10-10 10 10" stroke="#3B7FAD" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Tray Front Plate (with Notch) -->
+  <path d="M12 36h12l3 4h10l3-4h12v16H12z" stroke="#405269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="#405269" fill-opacity="0.15"/>
+</svg>

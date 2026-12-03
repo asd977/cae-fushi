@@ -1,0 +1,6 @@
+{
+    "active_mesh_plan_kind": "MeshRoot",
+    "has_grid": true,
+    "mesh_restore_mode": "msh",
+    "snapshot_file": "galvanic_tank.msh"
+}

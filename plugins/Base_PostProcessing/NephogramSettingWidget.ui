@@ -1,0 +1,353 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+ <class>NephogramSettingWidget</class>
+ <widget class="QWidget" name="NephogramSettingWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>374</width>
+    <height>860</height>
+   </rect>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <layout class="QVBoxLayout" name="contentLayout">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <property name="leftMargin">
+      <number>9</number>
+     </property>
+     <property name="topMargin">
+      <number>9</number>
+     </property>
+     <property name="rightMargin">
+      <number>9</number>
+     </property>
+     <property name="bottomMargin">
+      <number>9</number>
+     </property>
+     <item>
+      <widget class="QGroupBox" name="dataGroupBox">
+       <property name="title">
+        <string>结果</string>
+       </property>
+       <layout class="QGridLayout" name="dataGridLayout" columnstretch="0,1">
+        <item row="0" column="0">
+         <widget class="QLabel" name="analysisLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+          <property name="text">
+           <string>计算工况</string>
+          </property>
+          <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+        </item>
+        <item row="0" column="1">
+         <widget class="QComboBox" name="analysisComboBox" />
+        </item>
+        <property name="leftMargin">
+         <number>9</number>
+        </property>
+        <property name="topMargin">
+         <number>9</number>
+        </property>
+        <property name="rightMargin">
+         <number>9</number>
+        </property>
+        <property name="bottomMargin">
+         <number>9</number>
+        </property>
+        <property name="spacing">
+         <number>8</number>
+        </property>
+        <item row="1" column="0">
+         <widget class="QLabel" name="label_result_dir">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+          <property name="text">
+           <string>结果阶段</string>
+          </property>
+          <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QComboBox" name="resultDirComboBox">
+          <property name="minimumSize">
+           <size>
+            <width>10</width>
+            <height>0</height>
+           </size>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="0">
+         <widget class="QLabel" name="resultTimeLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+          <property name="text">
+           <string>结果时刻</string>
+          </property>
+          <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+        </item>
+        <item row="2" column="1">
+         <widget class="QComboBox" name="resultTimeComboBox" />
+        </item>
+        <item row="3" column="0">
+         <widget class="QLabel" name="label_step">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+          <property name="text">
+           <string>结果文件</string>
+          </property>
+          <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+        </item>
+        <item row="3" column="1">
+         <widget class="QComboBox" name="stepComboBox">
+          <property name="minimumSize">
+           <size>
+            <width>10</width>
+            <height>0</height>
+           </size>
+          </property>
+         </widget>
+        </item>
+        <item row="4" column="0">
+         <widget class="QLabel" name="label_scalar">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+          <property name="text">
+           <string>物理量</string>
+          </property>
+          <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+        </item>
+        <item row="4" column="1">
+         <widget class="QComboBox" name="scalarComboBox">
+          <property name="minimumSize">
+           <size>
+            <width>10</width>
+            <height>0</height>
+           </size>
+          </property>
+         </widget>
+        </item>
+        <item row="5" column="1">
+         <widget class="QCheckBox" name="showExcavatedCheckBox">
+          <property name="visible">
+           <bool>false</bool>
+          </property>
+          <property name="text">
+           <string>显示已开挖区域</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="displayGroupBox">
+       <property name="title">
+        <string>显示</string>
+       </property>
+       <layout class="QGridLayout" name="displayGridLayout" columnstretch="0,1">
+        <property name="leftMargin">
+         <number>9</number>
+        </property>
+        <property name="topMargin">
+         <number>9</number>
+        </property>
+        <property name="rightMargin">
+         <number>9</number>
+        </property>
+        <property name="bottomMargin">
+         <number>9</number>
+        </property>
+        <property name="horizontalSpacing">
+         <number>8</number>
+        </property>
+        <property name="verticalSpacing">
+         <number>7</number>
+        </property>
+        <item row="0" column="0">
+         <widget class="QCheckBox" name="showScalarBarCheckBox">
+          <property name="text">
+           <string>显示色标</string>
+          </property>
+          <property name="checked">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="0">
+         <widget class="QCheckBox" name="showContourCheckBox">
+          <property name="text">
+           <string>显示等值线</string>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="1">
+         <widget class="QPushButton" name="displaySettingsButton">
+          <property name="text">
+           <string>显示设置...</string>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="0" colspan="2">
+         <widget class="QCheckBox" name="autoRangeCheckBox">
+          <property name="visible">
+           <bool>false</bool>
+          </property>
+          <property name="text">
+           <string>自动使用数据范围</string>
+          </property>
+          <property name="checked">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="0">
+         <widget class="QLabel" name="rangeMinLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+          <property name="visible">
+           <bool>false</bool>
+          </property>
+          <property name="text">
+           <string>范围下限</string>
+          </property>
+          <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+        </item>
+        <item row="3" column="1">
+         <widget class="QDoubleSpinBox" name="rangeMinSpinBox">
+          <property name="visible">
+           <bool>false</bool>
+          </property>
+          <property name="decimals">
+           <number>6</number>
+          </property>
+          <property name="keyboardTracking">
+           <bool>false</bool>
+          </property>
+         </widget>
+        </item>
+        <item row="4" column="0">
+         <widget class="QLabel" name="rangeMaxLabel">
+ <property name="sizePolicy">
+  <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+   <horstretch>0</horstretch>
+   <verstretch>0</verstretch>
+  </sizepolicy>
+ </property>
+          <property name="visible">
+           <bool>false</bool>
+          </property>
+          <property name="text">
+           <string>范围上限</string>
+          </property>
+          <property name="wordWrap">
+  <bool>false</bool>
+ </property>
+</widget>
+        </item>
+        <item row="4" column="1">
+         <widget class="QDoubleSpinBox" name="rangeMaxSpinBox">
+          <property name="visible">
+           <bool>false</bool>
+          </property>
+          <property name="decimals">
+           <number>6</number>
+          </property>
+          <property name="keyboardTracking">
+           <bool>false</bool>
+          </property>
+          <property name="value">
+           <double>1.000000000000000</double>
+          </property>
+         </widget>
+        </item>
+        <item row="5" column="0" colspan="2">
+         <widget class="QLabel" name="legendMoveHintLabel">
+          <property name="text">
+           <string>按住鼠标中键可拖动色标</string>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <spacer name="verticalSpacer">
+       <property name="orientation">
+        <enum>Qt::Vertical</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>20</width>
+         <height>40</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>

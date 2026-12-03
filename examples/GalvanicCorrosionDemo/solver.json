@@ -1,0 +1,19 @@
+{
+    "lastSuccessCaseDir": "corrosion/galvanic_demo",
+    "schema": 1,
+    "solver": {
+        "caseName": "galvanic_demo",
+        "feOrder": 1,
+        "linMaxIter": 2000,
+        "linRelTol": "1e-9",
+        "mode": 1,
+        "newtonDamping": 1,
+        "newtonMaxIter": 80,
+        "newtonRelTol": "1e-6",
+        "refineLevels": 0,
+        "seriesDurationHours": 240,
+        "seriesSteps": 5,
+        "useLineSearch": true,
+        "usePrimaryWarmStart": true
+    }
+}

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>GlobalParameterSettingWidget</class>
+ <widget class="QWidget" name="GlobalParameterSettingWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+      <item>
+    <widget class="QLabel" name="pageNameLabel">
+     <property name="text">
+      <string>Form</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="sectionTitleButton">
+     <property name="text">
+      <string>功能设置</string>
+     </property>
+    </widget>
+   </item>
+<item>
+    <widget class="QTableWidget" name="kvTable" />
+   </item>
+   <item>
+    <widget class="QPushButton" name="addRowBtn">
+     <property name="text">
+      <string>添加</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="removeRowBtn">
+     <property name="text">
+      <string>删除</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="KeyValueLineEdit" name="lineEdit" />
+   </item>
+     <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+</layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>KeyValueLineEdit</class>
+   <extends>QLineEdit</extends>
+   <header>KeyValueLineEdit.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources />
+ <connections />
+</ui>

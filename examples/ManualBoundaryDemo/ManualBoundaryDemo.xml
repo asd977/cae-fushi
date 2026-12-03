@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SmartCAEProject version="1.0">
+    <Name>单域海水电偶腐蚀(边界面手动参数)示例</Name>
+    <ProjectFiles>
+        <PreProcessing>preprocessing.json</PreProcessing>
+        <PostProcessing>postprocessing.json</PostProcessing>
+        <Mesh>mesh.json</Mesh>
+        <Material>material.json</Material>
+        <Solver>solver.json</Solver>
+        <Surrogate>surrogate_model.json</Surrogate>
+    </ProjectFiles>
+    <GlobalValues>
+        <Value key="mesh_dimension" type="int">3</Value>
+        <Value key="project.cad.lengthUnit" type="string">m</Value>
+        <Value key="project.lengthSystemVersion" type="int">1</Value>
+    </GlobalValues>
+</SmartCAEProject>

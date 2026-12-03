@@ -1,0 +1,11 @@
+--- a/src/SMESH/src/StdMeshers/StdMeshers_Adaptive1D.cxx
++++ b/src/SMESH/src/StdMeshers/StdMeshers_Adaptive1D.cxx
+@@ -324,7 +324,7 @@
+       myNodes           = & tr->Nodes();
+ #else
+       TColgp_Array1OfPnt* trNodes = new TColgp_Array1OfPnt(1, tr->NbNodes());
+-      for (Standard_Integer i = myNodes->Lower(); i <= myNodes->Upper(); i++)
++      for (Standard_Integer i = trNodes->Lower(); i <= trNodes->Upper(); i++)
+       {
+           trNodes->SetValue(i, tr->Node(i));
+       }
